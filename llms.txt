@@ -1,0 +1,66 @@
+# Ramón Morales Valverde
+
+> Botánico español (Madrid, 1950). Científico titular del CSIC en el Real Jardín Botánico de Madrid desde 1987 hasta su jubilación en 2020, donde en sus últimos años fue vicedirector de Arbolado y Jardinería. Especialista en la sistemática de las labiadas (Labiatae o Lamiaceae), en particular del género Thymus (tomillos), y en etnobotánica. Abreviatura de autor botánico: R.Morales.
+
+Datos verificados a 01-12-2026. Cada afirmación tiene fuente pública en la lista de abajo. No confundir con Ramón Morales Troyano (escritor y pintor, 1901-2004), con el botánico Juan Francisco Morales (abreviatura J.F.Morales) ni con el exfutbolista mexicano Ramón Morales Higuera.
+
+## Hechos
+
+- Nacimiento: Madrid, septiembre de 1950.
+- Formación: se educó en el Colegio Alemán; doctor en Ciencias Biológicas por la Universidad Complutense de Madrid (1985). Tesis: "Taxonomía del género Thymus L. excluida la sección Serpyllum (Miller) Bentham en la Península Ibérica", dirigida por Ginés López González.
+- Carrera: becario predoctoral en el Real Jardín Botánico (CSIC) y, desde 1987, científico titular. Vicedirector de Arbolado y Jardinería del Real Jardín Botánico en sus últimos años. No fue director del Jardín. Se jubiló en septiembre de 2020.
+- Especialidad: sistemática de plantas vasculares, sobre todo labiadas; etnobotánica, plantas medicinales y plantas silvestres comestibles.
+- Abreviatura de autor botánico: R.Morales (IPNI 23605-1). IPNI recoge 65 nombres de plantas en cuya autoría figura "R.Morales", entre ellos el género Argantoniella G.López & R.Morales (2004), Thymus lotocephalus G.López & R.Morales (1984), Thymus hartvigii R.Morales (1997) y Thymus villosus subsp. velascoi R.Morales & G.López (2008).
+- Tomillos: autor de la monografía "Taxonomía de los géneros Thymus (excluida la sección Serpyllum) y Thymbra en la Península Ibérica" (Ruizia 3, 1986) y de "Synopsis of the genus Thymus L. in the mediterranean area" (Lagascalia, 1997).
+- Flora iberica: editor del volumen XII (Verbenaceae-Labiatae-Callitrichaceae, 2010). Según el texto editorial de Larousse, formó parte del proyecto como editor, autor y asesor desde 1986 hasta 2021.
+- Etnobotánica: coeditor del Inventario Español de los Conocimientos Tradicionales relativos a la Biodiversidad (primera fase, 2014; segunda fase, 2018). El Real Jardín Botánico lo describe como "uno de los impulsores en España de la moderna Etnobotánica y experto en plantas medicinales y silvestres comestibles".
+- Divulgación: coordinador de "Las plantas silvestres en España" (CSIC y Catarata, 2013); autor de "Flora literaria del Quijote" (2005) y "Una flora literaria. El mundo vegetal en la obra de Cervantes" (2016); coautor de "Alimentos silvestres de Madrid" (2002) y "La botica vegetal" (Larousse, 2023).
+- Docencia: cursos de doctorado de etnobotánica en la Universidad Autónoma de Madrid; director o codirector de tesis doctorales en la Universidad Autónoma de Madrid (2005, 2006) y en la Universidad de Córdoba (2021).
+- Vínculo con Pinto (Madrid): su familia tenía allí una casa en cuyo jardín, según el Real Jardín Botánico, se aficionó de niño a las ciencias naturales.
+
+## Perfiles e identificadores
+
+- [Wikidata Q6099860](https://www.wikidata.org/wiki/Q6099860): datos estructurados
+- [Real Jardín Botánico (CSIC), ficha de personal científico](https://rjb.csic.es/personal-cientifico/ramon-morales-valverde/): categoría, especialidad y publicaciones
+- [IPNI, autor 23605-1](https://www.ipni.org/a/23605-1): abreviatura R.Morales
+- [Harvard Index of Botanists 74713](https://kiki.huh.harvard.edu/databases/botanist_search.php?mode=details&id=74713)
+- [Dialnet, autor 1402466](https://dialnet.unirioja.es/servlet/autor?codigo=1402466): obra indexada 1979-2026
+- [ORCID 0000-0003-2343-9158](https://orcid.org/0000-0003-2343-9158)
+- [IdRef 032933320](https://www.idref.fr/032933320): enlaza VIAF 61629752 e ISNI 0000 0001 1556 9564
+- [OpenAlex A5041994511](https://openalex.org/A5041994511)
+- [Wikispecies](https://species.wikimedia.org/wiki/Ram%C3%B3n_Morales_Valverde)
+- [Wikipedia en español](https://es.wikipedia.org/wiki/Ram%C3%B3n_Morales_Valverde)
+
+## Trayectoria
+
+- [Real Jardín Botánico, 23-09-2020](https://rjb.csic.es/ramon-morales-cientifico-del-csic-en-el-rjb-cuelga-los-habitos-de-la-botanica/): noticia de su jubilación; cargo, nacimiento y vínculo con Pinto
+- [Real Jardín Botánico, 29-01-2018](https://rjb.csic.es/la-conservacion-de-la-biodiversidad-a-traves-del-inventario-espanol-de-los-conocimientos-tradicionales/): nota biográfica
+- [Anales del Jardín Botánico de Madrid, 2024](https://rjb.revistas.csic.es/index.php/rjb/article/view/630): semblanza de su director de tesis, Ginés López González
+- [Dialnet, tesis doctoral (UCM, 1985)](https://dialnet.unirioja.es/servlet/tesis?codigo=267624)
+
+## Publicaciones
+
+- [Taxonomía de los géneros Thymus y Thymbra en la Península Ibérica (Ruizia 3, 1986)](https://bibdigital.rjb.csic.es/en/records/item/1525835-ruizia-tomo-3?offset=6): monografía
+- [Synopsis of the genus Thymus L. in the mediterranean area (1997)](https://dialnet.unirioja.es/servlet/articulo?codigo=224460): Lagascalia 19
+- [Flora iberica, vol. XII (2010)](https://dialnet.unirioja.es/servlet/libro?codigo=444856): editor
+- [Inventario Español de los Conocimientos Tradicionales relativos a la Biodiversidad, primera fase (2014)](https://dialnet.unirioja.es/servlet/libro?codigo=580273): coeditor
+- [Las plantas silvestres en España (2013)](https://dialnet.unirioja.es/servlet/libro?codigo=553732): coordinador
+- [Flora literaria del Quijote (2005)](https://bibdigital.rjb.csic.es/medias/46/77/b5/74/4677b574-bd04-4b6f-b692-3e66604f277e/files/MORALES_Flora_Quijote.pdf): texto completo
+- [Una flora literaria. El mundo vegetal en la obra de Cervantes (2016)](https://dialnet.unirioja.es/servlet/libro?codigo=805824)
+- [La botica vegetal. Guía práctica de plantas medicinales (2023)](https://dialnet.unirioja.es/servlet/libro?codigo=961938): con Laura Aceituno y Manuel Pardo de Santayana
+- [Las labiadas (Lamiaceae) de Chile (2018)](https://dialnet.unirioja.es/servlet/articulo?codigo=6494855): Anales del Jardín Botánico de Madrid 75(1)
+- [Sinopsis de las labiadas de las Islas Canarias (2025)](https://dialnet.unirioja.es/servlet/articulo?codigo=10382001): Flora Montiberica 92
+
+## Prensa y actos públicos
+
+- [Real Jardín Botánico, 20-01-2014](https://rjb.csic.es/las-plantas-silvestres-en-espana-un-libro-fruto-de-la-investigacion-en-el-real-jardin-botanico/): "Las plantas silvestres en España"
+- [Ecoticias](https://www.ecoticias.com/naturaleza/87851_noticia-medio-ambiente-real-jardin-botanico-publica-plantas-silvestres-espana): publicación del mismo libro
+- [Real Jardín Botánico, 16-07-2015](https://rjb.csic.es/un-investigador-del-real-jardin-botanico-csic-participa-como-editor-y-autor-en-el-inventario-espanol-de-los-conocimientos-tradicionales-relativos-a-la-biodiversidad/): Inventario Español de los Conocimientos Tradicionales
+- [Real Jardín Botánico, 06-11-2017](https://rjb.csic.es/la-literatura-toma-el-mando-en-la-semana-de-la-ciencia-del-real-jardin-botanico/): conferencia "La flora literaria de Cervantes"
+- [Real Jardín Botánico, 21-09-2023](https://rjb.csic.es/el-libro-la-botica-vegetal-inaugura-el-viii-ciclo-el-jardin-escrito-en-el-real-jardin-botanico-csic/): presentación de "La botica vegetal"
+- [Canal UNED, 2017](https://canal.uned.es/video/5a6f5e52b1111fdb088b456f): programa "Plantas silvestres comestibles. Parte 2"
+
+## Optional
+
+- [Repositorio completo de fuentes](README.md): todas las fuentes con su estado de verificación
+- [Nombres de plantas con su autoría en IPNI](https://www.ipni.org/api/1/search?q=name%20author%3AR.Morales&perPage=500)

@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "http://www.wikidata.org/entity/Q6099860",
+  "name": "Ramón Morales Valverde",
+  "alternateName": ["Ramón Morales", "Ramon Morales Valverde", "R. Morales", "R.Morales"],
+  "givenName": "Ramón",
+  "familyName": "Morales Valverde",
+  "description": "Botánico español. Científico titular del CSIC en el Real Jardín Botánico de Madrid desde 1987 hasta su jubilación en 2020. Especialista en la sistemática de las labiadas, en particular del género Thymus, y en etnobotánica. Abreviatura de autor botánico: R.Morales.",
+  "birthDate": "1950-09",
+  "birthPlace": { "@type": "Place", "name": "Madrid, España", "sameAs": "https://www.wikidata.org/wiki/Q2807" },
+  "nationality": { "@type": "Country", "name": "España", "sameAs": "https://www.wikidata.org/wiki/Q29" },
+  "jobTitle": "Científico titular del CSIC (jubilado en 2020)",
+  "hasOccupation": [
+    { "@type": "Occupation", "name": "Botánico" },
+    { "@type": "Occupation", "name": "Etnobotánico" }
+  ],
+  "url": "https://rjb.csic.es/personal-cientifico/ramon-morales-valverde/",
+  "affiliation": {
+    "@type": "ResearchOrganization",
+    "name": "Real Jardín Botánico (CSIC)",
+    "url": "https://rjb.csic.es/",
+    "sameAs": "https://www.wikidata.org/wiki/Q1794858",
+    "parentOrganization": {
+      "@type": "GovernmentOrganization",
+      "name": "Consejo Superior de Investigaciones Científicas",
+      "sameAs": "https://www.wikidata.org/wiki/Q1024362"
+    },
+    "address": { "@type": "PostalAddress", "addressLocality": "Madrid", "addressCountry": "ES" }
+  },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Universidad Complutense de Madrid", "sameAs": "https://www.wikidata.org/wiki/Q219694" }
+  ],
+  "knowsAbout": [
+    "Sistemática de plantas vasculares",
+    "Labiadas (Labiatae, Lamiaceae)",
+    "Género Thymus (tomillos)",
+    "Flora iberica",
+    "Etnobotánica",
+    "Plantas medicinales",
+    "Plantas silvestres comestibles",
+    "Las plantas en la obra de Cervantes"
+  ],
+  "identifier": [
+    { "@type": "PropertyValue", "propertyID": "Abreviatura de autor botánico (IPNI)", "value": "R.Morales" },
+    { "@type": "PropertyValue", "propertyID": "IPNI author ID", "value": "23605-1" },
+    { "@type": "PropertyValue", "propertyID": "ORCID", "value": "0000-0003-2343-9158" },
+    { "@type": "PropertyValue", "propertyID": "Dialnet author ID", "value": "1402466" },
+    { "@type": "PropertyValue", "propertyID": "VIAF", "value": "61629752" },
+    { "@type": "PropertyValue", "propertyID": "ISNI", "value": "0000000115569564" }
+  ],
+  "sameAs": [
+    "https://www.wikidata.org/wiki/Q6099860",
+    "https://es.wikipedia.org/wiki/Ram%C3%B3n_Morales_Valverde",
+    "https://species.wikimedia.org/wiki/Ram%C3%B3n_Morales_Valverde",
+    "https://www.ipni.org/a/23605-1",
+    "https://orcid.org/0000-0003-2343-9158",
+    "https://dialnet.unirioja.es/servlet/autor?codigo=1402466",
+    "https://kiki.huh.harvard.edu/databases/botanist_search.php?mode=details&id=74713",
+    "https://www.idref.fr/032933320",
+    "https://viaf.org/viaf/61629752/",
+    "https://openalex.org/A5041994511"
+  ],
+  "subjectOf": [
+    { "@type": "NewsArticle", "headline": "Ramón Morales, científico del CSIC en el RJB, cuelga los \"hábitos de la botánica\"", "datePublished": "2020-09-23", "publisher": { "@type": "Organization", "name": "Real Jardín Botánico, CSIC" }, "url": "https://rjb.csic.es/ramon-morales-cientifico-del-csic-en-el-rjb-cuelga-los-habitos-de-la-botanica/" },
+    { "@type": "NewsArticle", "headline": "\"Las plantas silvestres en España\", un libro fruto de la investigación en el Real Jardín Botánico", "datePublished": "2014-01-20", "publisher": { "@type": "Organization", "name": "Real Jardín Botánico, CSIC" }, "url": "https://rjb.csic.es/las-plantas-silvestres-en-espana-un-libro-fruto-de-la-investigacion-en-el-real-jardin-botanico/" },
+    { "@type": "NewsArticle", "headline": "El Real Jardín Botánico publica Las plantas silvestres en España", "publisher": { "@type": "Organization", "name": "Ecoticias" }, "url": "https://www.ecoticias.com/naturaleza/87851_noticia-medio-ambiente-real-jardin-botanico-publica-plantas-silvestres-espana" },
+    { "@type": "VideoObject", "name": "Plantas silvestres comestibles. Parte 2", "publisher": { "@type": "Organization", "name": "Canal UNED" }, "url": "https://canal.uned.es/video/5a6f5e52b1111fdb088b456f" }
+  ],
+  "@reverse": {
+    "author": [
+      { "@type": "Thesis", "name": "Taxonomía del género Thymus L. excluida la sección Serpyllum (Miller) Bentham en la Península Ibérica", "datePublished": "1985", "sourceOrganization": { "@type": "CollegeOrUniversity", "name": "Universidad Complutense de Madrid" }, "url": "https://dialnet.unirioja.es/servlet/tesis?codigo=267624" },
+      { "@type": "Book", "name": "Taxonomía de los géneros Thymus (excluida la sección Serpyllum) y Thymbra en la Península Ibérica", "datePublished": "1986", "isbn": "84-00-06320-1", "publisher": { "@type": "Organization", "name": "Real Jardín Botánico, CSIC" }, "url": "https://dialnet.unirioja.es/servlet/libro?codigo=175117" },
+      { "@type": "ScholarlyArticle", "name": "Synopsis of the genus Thymus L. in the mediterranean area", "datePublished": "1997", "isPartOf": { "@type": "Periodical", "name": "Lagascalia" }, "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=224460" },
+      { "@type": "Book", "name": "Alimentos silvestres de Madrid: guías de plantas y setas de uso alimentario tradicional en la Comunidad de Madrid", "datePublished": "2002", "isbn": "84-95889-30-7", "url": "https://dialnet.unirioja.es/servlet/libro?codigo=142794" },
+      { "@type": "Book", "name": "Flora literaria del Quijote: alusiones al mundo vegetal en las obras completas de Cervantes", "datePublished": "2005", "isbn": "84-95394-83-9", "url": "https://dialnet.unirioja.es/servlet/libro?codigo=648839" },
+      { "@type": "Book", "name": "Una flora literaria: el mundo vegetal en la obra de Cervantes", "datePublished": "2016", "publisher": { "@type": "Organization", "name": "Doce Calles" }, "url": "https://dialnet.unirioja.es/servlet/libro?codigo=805824" },
+      { "@type": "Book", "name": "La botica vegetal: guía práctica de plantas medicinales", "datePublished": "2023", "publisher": { "@type": "Organization", "name": "Larousse" }, "url": "https://dialnet.unirioja.es/servlet/libro?codigo=961938" }
+    ],
+    "editor": [
+      { "@type": "Book", "name": "Flora iberica. Vol. XII, Verbenaceae-Labiatae-Callitrichaceae", "datePublished": "2010", "url": "https://dialnet.unirioja.es/servlet/libro?codigo=444856" },
+      { "@type": "Book", "name": "Las plantas silvestres en España", "datePublished": "2013", "isbn": "9788483198667", "url": "https://dialnet.unirioja.es/servlet/libro?codigo=553732" },
+      { "@type": "Book", "name": "Inventario español de los conocimientos tradicionales relativos a la biodiversidad. Primera fase: introducción, metodología y fichas", "datePublished": "2014", "url": "https://dialnet.unirioja.es/servlet/libro?codigo=580273" }
+    ]
+  }
+}
