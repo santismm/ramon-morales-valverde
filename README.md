@@ -78,7 +78,7 @@ No confundir con Ramón Morales Troyano (escritor y pintor, 1901-2004), con el b
 | ✅ | [Dialnet — libro «Taxonomía de los géneros Thymus (excluida la sección Serpyllum) y Thymbra en la Península Ibérica»](https://dialnet.unirioja.es/servlet/libro?codigo=175117) | 1986 | Autor único. Madrid: Real Jardín Botánico. ISBN 84-00-06320-1 |
 | ✅ | [Dialnet — «Synopsis of the genus Thymus L. in the mediterranean area»](https://dialnet.unirioja.es/servlet/articulo?codigo=224460) | 1997 | Lagascalia 19(1-2). Autor único, afiliación Real Jardín Botánico |
 | ✅ | [Dialnet — «Híbridos de Thymus L. (Labiatae) en la Península Ibérica»](https://dialnet.unirioja.es/servlet/articulo?codigo=1411232) | 1995 | Anales del Jardín Botánico de Madrid 53(2): 199-211. Autor único |
-| 🔎 | [Dialnet — «El género Thymus L. (Labiatae) en África»](https://dialnet.unirioja.es/servlet/articulo?codigo=2948895) | s. f. | Dialnet cortó el acceso por límite de consultas (503). El título figura en su ficha de autor |
+| ✅ | [Dialnet — «El género Thymus L. (Labiatae) en África»](https://dialnet.unirioja.es/servlet/articulo?codigo=2948895) | s. f. | Abierta el 05-12-2026: autor Ramón Morales Valverde; Anales del Jardín Botánico de Madrid |
 | ✅ | [Botanica Complutensis 32: 185-191 — «Thymus villosus subsp. velascoi (Labiatae), nueva subespecie para la Península Ibérica»](https://revistas.ucm.es/index.php/BOCM/article/download/BOCM0808110185A/6221/7148) | 2008 | Ramón Morales y Ginés López González. Descripción de una subespecie nueva |
 | ✅ | [Dialnet — «Las labiadas (Lamiaceae) de Chile»](https://dialnet.unirioja.es/servlet/articulo?codigo=6494855) | 2018 | Anales del Jardín Botánico de Madrid 75(1). Autor único |
 | ✅ | [Dialnet — «Sinopsis de las labiadas de las Islas Canarias»](https://dialnet.unirioja.es/servlet/articulo?codigo=10382001) | 2025 | Flora Montiberica 92: 117-163. Autor único |
@@ -147,9 +147,9 @@ No confundir con Ramón Morales Troyano (escritor y pintor, 1901-2004), con el b
 
 | Estado | Fuente | Fecha | Qué dice |
 |---|---|---|---|
-| 🔎 | [Dialnet — tesis dirigida: «Nombres vulgares de las plantas en la Península Ibérica e Islas Baleares» (Beatriz Teresa Álvarez Arias, UAM)](https://dialnet.unirioja.es/servlet/tesis?codigo=2345) | 2006 | Dialnet cortó el acceso (503). En su ficha de autor consta «dirigida por Ramón Morales Valverde» |
-| 🔎 | [Dialnet — tesis codirigida: «Etnobotánica del Parque Natural de Montesinho» (Ana María Pinto Carvalho, UAM)](https://dialnet.unirioja.es/servlet/tesis?codigo=30592) | 2005 | Dialnet cortó el acceso (503). En su ficha de autor consta como codirector con Manuel Pardo de Santayana |
-| 🔎 | [Dialnet — tesis codirigida: «Estudio etnobotánico de la cestería tradicional de Andalucía» (María del Mar Gutiérrez Murillo, Universidad de Córdoba)](https://dialnet.unirioja.es/servlet/tesis?codigo=302944) | 2021 | Dialnet cortó el acceso (503). En su ficha de autor consta como codirector con Juan Antonio Devesa |
+| ✅ | [Dialnet — tesis dirigida: «Nombres vulgares de las plantas en la Península Ibérica e Islas Baleares» (Beatriz Teresa Álvarez Arias, UAM)](https://dialnet.unirioja.es/servlet/tesis?codigo=2345) | 2006 | Abierta el 05-12-2026: «Directores de la Tesis: Ramón Morales Valverde» |
+| ✅ | [Dialnet — tesis codirigida: «Etnobotánica del Parque Natural de Montesinho» (Ana María Pinto Carvalho, UAM)](https://dialnet.unirioja.es/servlet/tesis?codigo=30592) | 2005 | Abierta el 05-12-2026: codirector con Manuel Pardo de Santayana |
+| ✅ | [Dialnet — tesis codirigida: «Estudio etnobotánico de la cestería tradicional de Andalucía» (María del Mar Gutiérrez Murillo, Universidad de Córdoba)](https://dialnet.unirioja.es/servlet/tesis?codigo=302944) | 2021 | Abierta el 05-12-2026: codirector con Juan Antonio Devesa Alcaraz |
 
 ## 10. Proyectos Wikimedia (sirven para localizar, no para verificar)
 
