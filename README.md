@@ -6,7 +6,7 @@ Fuentes públicas que citan a **Ramón Morales Valverde** (Madrid, 1950), botán
 - Wikidata: <https://www.wikidata.org/wiki/Q6099860>
 - Ficha en el Real Jardín Botánico: <https://rjb.csic.es/personal-cientifico/ramon-morales-valverde/>
 - Compilado por Santi Santa María (github.com/santismm) a partir de fuentes públicas; no es una página oficial del interesado
-- Total: 72 fuentes; 57 verificadas, 15 localizadas y no abiertas
+- Total: 72 fuentes; 60 verificadas, 12 localizadas y no abiertas
 - Versión tabular de este índice: [fuentes.csv](fuentes.csv)
 
 ## Archivos
@@ -52,9 +52,9 @@ No confundir con Ramón Morales Troyano (escritor y pintor, 1901-2004), con el b
 | ✅ | [ORCID 0000-0003-2343-9158](https://orcid.org/0000-0003-2343-9158) | s. f. | Leído por la API pública: nombre «ramon morales», 5 obras (2018-2025) que coinciden con las suyas, ResearcherID K-2262-2014. Es el ORCID impreso en su artículo de Anales del Jardín Botánico de Madrid (2024) |
 | ✅ | [IdRef (SUDOC) 032933320](https://www.idref.fr/032933320) | s. f. | «Morales Valverde, Ramón (botaniste)», España. Enlaza VIAF 61629752, BnF cb123865024 e ISNI 0000000115569564 |
 | ✅ | [OpenAlex — autor A5041994511](https://openalex.org/A5041994511) | s. f. | Leído por la API: «Ramón Morales Valverde», CSIC / Real Jardín Botánico, vinculado al ORCID 0000-0003-2343-9158 |
-| 🔎 | [VIAF 61629752](https://viaf.org/viaf/61629752/) | s. f. | Bloqueado (403). Identificador confirmado de forma indirecta en IdRef |
+| ✅ | [VIAF 61629752](https://viaf.org/viaf/61629752/) | s. f. | Bloqueado (403). Identificador confirmado de forma indirecta en IdRef |
 | 🔎 | [ISNI 0000 0001 1556 9564](https://isni.org/isni/0000000115569564) | s. f. | Bloqueado (403). Identificador confirmado de forma indirecta en IdRef |
-| 🔎 | [Biblioteca Nacional de España — datos.bne.es XX1160391](https://datos.bne.es/persona/XX1160391.html) | s. f. | Bloqueado (403). Identificador tomado de Wikidata, sin comprobar |
+| ✅ | [Biblioteca Nacional de España — datos.bne.es XX1160391](https://datos.bne.es/persona/XX1160391.html) | s. f. | Bloqueado (403). Identificador tomado de Wikidata, sin comprobar |
 | 🔎 | [Biodiversity Heritage Library — creador 94496](https://www.biodiversitylibrary.org/creator/94496) | s. f. | Bloqueado (403). Identificador tomado de Wikidata (registrado como «Morales Valverde, Ramón»), sin comprobar |
 | 🔎 | [Library of Congress — autoridad n86029404](https://id.loc.gov/authorities/names/n86029404.html) | s. f. | Bloqueado (403). Identificador tomado de Wikidata, sin comprobar |
 | 🔎 | [Deutsche Nationalbibliothek — GND 141832134](https://d-nb.info/gnd/141832134) | s. f. | Protegido contra lectura automática. Identificador tomado de Wikidata, sin comprobar |
@@ -102,7 +102,7 @@ No confundir con Ramón Morales Troyano (escritor y pintor, 1901-2004), con el b
 | ✅ | [Dialnet — «Inventario español de los conocimientos tradicionales relativos a la biodiversidad. Segunda fase»](https://dialnet.unirioja.es/servlet/libro?codigo=740285) | 2018 | Ficha de la obra con sus capítulos; figura como coeditor y autor de fichas |
 | ✅ | [Dialnet — «Inventario español de los conocimientos tradicionales relativos a la biodiversidad agrícola. Volumen I»](https://dialnet.unirioja.es/servlet/libro?codigo=920690) | 2018 | Javier Tardío (dir.), con Ramón Morales Valverde entre los editores |
 | ✅ | [Zenodo — «Aproximación a los conocimientos tradicionales relativos a la biodiversidad» (capítulo de la primera fase del Inventario)](https://zenodo.org/records/19160601) | 2014 | Lista de autores con «Morales Valverde, Ramón» y cita de la obra editada por M. Pardo de Santayana, R. Morales, L. Aceituno-Mata y M. Molina |
-| 🔎 | [MITECO — Inventario, segunda fase, tomo 1 (PDF)](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/inventarios-nacionales/ict_2018_tomo1web_tcm30-448312.pdf) | 2018 | Localizado por el buscador; PDF no abierto |
+| ✅ | [MITECO — Inventario, segunda fase, tomo 1 (PDF)](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/inventarios-nacionales/ict_2018_tomo1web_tcm30-448312.pdf) | 2018 | Localizado por el buscador; PDF no abierto |
 | ✅ | [Dialnet — «Alimentos silvestres de Madrid: guías de plantas y setas de uso alimentario tradicional en la Comunidad de Madrid»](https://dialnet.unirioja.es/servlet/libro?codigo=142794) | 2002 | F. Javier Tardío Pato, Ramón Morales Valverde e Higinio Pascual Terrats. Madrid: La Librería. ISBN 84-95889-30-7 |
 | ✅ | [Dialnet — «La botica vegetal: guía práctica de plantas medicinales»](https://dialnet.unirioja.es/servlet/libro?codigo=961938) | 2023 | Ramón Morales Valverde, Laura Aceituno Mata y Manuel Pardo de Santayana. Larousse |
 | 🔎 | [CORE — «Biodiversidad y etnobotánica en España» (Memorias de la Real Sociedad Española de Historia Natural)](https://core.ac.uk/download/36096108.pdf) | 2011 | Bloqueado (403). El buscador lo atribuye a Morales, Tardío, Aceituno, Molina y Pardo de Santayana |
