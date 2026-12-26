@@ -6,7 +6,7 @@ Fuentes públicas que citan a **Ramón Morales Valverde** (Madrid, 1950), botán
 - Wikidata: <https://www.wikidata.org/wiki/Q6099860>
 - Ficha en el Real Jardín Botánico: <https://rjb.csic.es/personal-cientifico/ramon-morales-valverde/>
 - Compilado por Santi Santa María (github.com/santismm) a partir de fuentes públicas; no es una página oficial del interesado
-- Total: 72 fuentes; 60 verificadas, 12 localizadas y no abiertas
+- Total: 72 fuentes; 67 verificadas, 4 localizadas y no abiertas, 1 enlace roto
 - Versión tabular de este índice: [fuentes.csv](fuentes.csv)
 
 ## Archivos
@@ -52,13 +52,13 @@ No confundir con Ramón Morales Troyano (escritor y pintor, 1901-2004), con el b
 | ✅ | [ORCID 0000-0003-2343-9158](https://orcid.org/0000-0003-2343-9158) | s. f. | Leído por la API pública: nombre «ramon morales», 5 obras (2018-2025) que coinciden con las suyas, ResearcherID K-2262-2014. Es el ORCID impreso en su artículo de Anales del Jardín Botánico de Madrid (2024) |
 | ✅ | [IdRef (SUDOC) 032933320](https://www.idref.fr/032933320) | s. f. | «Morales Valverde, Ramón (botaniste)», España. Enlaza VIAF 61629752, BnF cb123865024 e ISNI 0000000115569564 |
 | ✅ | [OpenAlex — autor A5041994511](https://openalex.org/A5041994511) | s. f. | Leído por la API: «Ramón Morales Valverde», CSIC / Real Jardín Botánico, vinculado al ORCID 0000-0003-2343-9158 |
-| ✅ | [VIAF 61629752](https://viaf.org/viaf/61629752/) | s. f. | Bloqueado (403). Identificador confirmado de forma indirecta en IdRef |
+| ✅ | [VIAF 61629752](https://viaf.org/viaf/61629752/) | s. f. | Abierta el 26-12-2026: «Morales Valverde, Ramón, 1950-», «Ramón Morales Valverde Spanish botanist» |
 | 🔎 | [ISNI 0000 0001 1556 9564](https://isni.org/isni/0000000115569564) | s. f. | Bloqueado (403). Identificador confirmado de forma indirecta en IdRef |
-| ✅ | [Biblioteca Nacional de España — datos.bne.es XX1160391](https://datos.bne.es/persona/XX1160391.html) | s. f. | Bloqueado (403). Identificador tomado de Wikidata, sin comprobar |
-| 🔎 | [Biodiversity Heritage Library — creador 94496](https://www.biodiversitylibrary.org/creator/94496) | s. f. | Bloqueado (403). Identificador tomado de Wikidata (registrado como «Morales Valverde, Ramón»), sin comprobar |
-| 🔎 | [Library of Congress — autoridad n86029404](https://id.loc.gov/authorities/names/n86029404.html) | s. f. | Bloqueado (403). Identificador tomado de Wikidata, sin comprobar |
-| 🔎 | [Deutsche Nationalbibliothek — GND 141832134](https://d-nb.info/gnd/141832134) | s. f. | Protegido contra lectura automática. Identificador tomado de Wikidata, sin comprobar |
-| 🔎 | [Bionomia — perfil de recolector Q6099860](https://bionomia.net/Q6099860) | s. f. | Bloqueado (403). Enlace deducido de las referencias de Wikidata |
+| ✅ | [Biblioteca Nacional de España — datos.bne.es XX1160391](https://datos.bne.es/persona/XX1160391.html) | s. f. | Abierta el 26-12-2026: «Morales Valverde, Ramón (1950-)», campo de actividad Botánica, autor de 8 obras |
+| ✅ | [Biodiversity Heritage Library — creador 94496](https://www.biodiversitylibrary.org/creator/94496) | s. f. | Abierta el 26-12-2026: «Morales Valverde, Ramón», cuatro libros, entre ellos Flora iberica vol. 12, «Flora literaria del Quijote» y la taxonomía de Thymus (1986). LCCN n86029404 |
+| ✅ | [Library of Congress — autoridad n86029404](https://id.loc.gov/authorities/names/n86029404.html) | s. f. | Abierta el 26-12-2026: «Morales Valverde, Ramón». Fuente del registro: «Taxonomía de los géneros Thymus» (1986). Enlaza VIAF 61629752 e ISNI 0000000115569564 |
+| ✅ | [Deutsche Nationalbibliothek — GND 141832134](https://d-nb.info/gnd/141832134) | s. f. | Abierta el 26-12-2026: «Morales, Ramón», otros nombres «Morales Valverde, Ramón»; 1950-; «Biologe» |
+| ❌ | [Bionomia — perfil de recolector Q6099860](https://bionomia.net/Q6099860) | s. f. | Abierta el 26-12-2026: el sitio responde «No encontrado». El enlace se había deducido de las referencias de Wikidata |
 
 ## 2. Trayectoria y biografía
 
